@@ -1,0 +1,11 @@
+node_modules/
+*.log
+.env
+.env.*
+.obsidian/
+.trash/
+data.json
+backup-before-install/
+附件自动清理插件-介绍与安装.md
+.DS_Store
+Thumbs.db

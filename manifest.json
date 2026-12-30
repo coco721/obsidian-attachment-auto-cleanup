@@ -1,0 +1,9 @@
+{
+	"id": "attachment-auto-cleanup",
+	"name": "附件自动清理",
+	"version": "1.1.0",
+	"minAppVersion": "1.8.7",
+	"description": "剪切时保留附件。本机删除链接等 30 秒，外部同步等 10 分钟，重启后继续检查。仅清理 attachments 里全库不再引用的附件。",
+	"author": "mynote 本地设置",
+	"isDesktopOnly": false
+}

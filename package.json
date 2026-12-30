@@ -1,0 +1,15 @@
+{
+  "private": true,
+  "scripts": {
+    "build": "tsc --noEmit && esbuild src/main.ts --bundle --external:obsidian --external:@codemirror/* --format=cjs --platform=browser --target=es2022 --outfile=main.js",
+    "test": "npm run build && node --test test/cleanup.test.cjs"
+  },
+  "dependencies": {
+    "@codemirror/state": "6.7.6",
+    "@codemirror/view": "6.43.13",
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "obsidian": "^1.16.0",
+    "typescript": "^7.1.2"
+  }
+}
